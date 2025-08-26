@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Deals</h2>
+<ul>
+{% for deal in deals %}
+<li>{{ deal.year }} {{ deal.make }} {{ deal.model }} - ₡{{ "{:,.0f}".format(deal.price) }} ({{ deal.discount }}% below market)</li>
+{% endfor %}
+</ul>
+{% endblock %}
